@@ -1,0 +1,597 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101311">
+  <meta name="description" content="Chalchin's Roblox QA portfolio. Gameplay testing, player experience feedback, and illustrative QA reports.">
+  <title>Chalchin — Roblox QA Portfolio</title>
+  <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <svg class="svg-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-mark" viewBox="0 0 32 32"><path d="M25 5H11L5 11v10l6 6h14v-6H14l-3-3v-4l3-3h11z" fill="currentColor"/><path d="M21 13h6v6h-6z" fill="currentColor"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/><path d="M12 2v4m0 12v4M2 12h4m12 0h4"/></symbol>
+    <symbol id="i-game" viewBox="0 0 24 24"><path d="M8 7h8c3 0 4 2 5 6l1 4c.5 3-2 4-4 2l-3-3H9l-3 3c-2 2-4.5 1-4-2l1-4c1-4 2-6 5-6zM7 10v5m-2.5-2.5h5m6-1h.1m2.9 3h.1"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20h16M7 16v-4m5 4V8m5 8V4"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5zm-9 9 9 5 9-5M3 16l9 5 9-5"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-repeat" viewBox="0 0 24 24"><path d="M4 8h14l-3-3m5 11H6l3 3M4 8l3-3m13 11-3 3"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 4h16v12H9l-5 4V4zM8 9h8m-8 3h5"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6zM14 3v6h5M9 13h7m-7 4h7"/></symbol>
+    <symbol id="i-cube" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7l9-5zm0 10v10M3 7l9 5 9-5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner wrap">
+      <a class="brand" href="#home" aria-label="Chalchin home">
+        <span class="brand-mark"><svg><use href="#i-mark"/></svg></span>
+        <span class="brand-name">CHALCHIN<small>QA PORTFOLIO</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation"><span></span><span></span><span class="sr-only">Toggle navigation</span></button>
+      <nav id="navigation" class="navigation" aria-label="Main navigation">
+        <a href="#specialties">Specialties</a><a href="#experience">Experience</a><a href="#games">Games</a><a href="#reports">Reports</a><a href="#skills">Skills</a><a href="#about">About</a>
+        <a class="nav-contact" href="#contact">Contact <svg><use href="#i-up"/></svg></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section id="home" class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="status-dot"></span> PERSONAL PORTFOLIO <span class="eyebrow-divider">/</span> CHALCHIN</div>
+          <p class="hero-kicker"><span class="short-line"></span> ROBLOX · QUALITY ASSURANCE</p>
+          <h1>Roblox QA<br><span class="hero-role">Tester / QA Lead</span></h1>
+          <p class="hero-description">I explore gameplay, document issues, and turn player feedback into clear, actionable insights for developers.</p>
+          <div class="hero-actions">
+            <a class="button button-light" href="#experience">Explore experience <svg><use href="#i-arrow"/></svg></a>
+            <a class="button button-outline" href="#contact">Get in touch <svg><use href="#i-up"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="wrap hero-meta">
+        <div><span class="meta-label">PLAYER SINCE</span><strong>2018</strong></div>
+        <div><span class="meta-label">PRIMARY FOCUS</span><strong>Gameplay QA</strong></div>
+        <div><span class="meta-label">TIMEZONE</span><strong>GMT−5</strong></div>
+        <a href="#specialties" class="scroll-link">Scroll to explore <span>↓</span></a>
+      </div>
+    </section>
+    <section id="specialties" class="section wrap">
+      <div class="section-heading"><p class="section-index">01 / SPECIALTIES</p><h2>What I test.</h2><p>From the first interaction to the longer progression loop, I look for issues that affect the player experience.</p></div>
+      <div class="specialty-grid">
+        <article class="specialty"><div class="card-top"><svg><use href="#i-target"/></svg><span>01</span></div><h3>Bug reporting</h3><p>Identify issues and describe reproducible steps, expected behavior, and impact.</p></article>
+        <article class="specialty"><div class="card-top"><svg><use href="#i-game"/></svg><span>02</span></div><h3>Gameplay testing</h3><p>Explore core mechanics, interactions, and unusual player actions.</p></article>
+        <article class="specialty"><div class="card-top"><svg><use href="#i-chart"/></svg><span>03</span></div><h3>Game balancing</h3><p>Evaluate difficulty, rewards, and the feel of competing choices.</p></article>
+        <article class="specialty"><div class="card-top"><svg><use href="#i-layers"/></svg><span>04</span></div><h3>Progression analysis</h3><p>Review pacing and identify points where progress may stall.</p></article>
+        <article class="specialty"><div class="card-top"><svg><use href="#i-eye"/></svg><span>05</span></div><h3>Feature evaluation</h3><p>Assess new features for clarity, usability, and consistent behavior.</p></article>
+        <article class="specialty"><div class="card-top"><svg><use href="#i-repeat"/></svg><span>06</span></div><h3>Retention suggestions</h3><p>Suggest ways to make returning play sessions more engaging.</p></article>
+        <article class="specialty"><div class="card-top"><svg><use href="#i-user"/></svg><span>07</span></div><h3>Player experience</h3><p>Share feedback on onboarding, controls, and moments of friction.</p></article>
+        <article class="specialty"><div class="card-top"><svg><use href="#i-chat"/></svg><span>08</span></div><h3>Developer communication</h3><p>Present observations and suggestions in a clear, useful format.</p></article>
+      </div>
+    </section>
+    <section id="experience" class="section section-band">
+      <div class="wrap">
+        <div class="section-heading"><p class="section-index">02 / EXPERIENCE</p><h2>QA experience.</h2><p>Selected QA connections in my portfolio.</p></div>
+        <div class="experience-list">
+          <article class="experience-row"><span class="row-number">01</span><div><h3>QA Central</h3><p>QA experience</p></div><span class="tag">QA</span></article>
+        </div>
+      </div>
+    </section>
+    <section id="games" class="section wrap">
+      <div class="section-heading"><p class="section-index">03 / GAMES TESTED</p><h2>Game experience.</h2><p>Games from my QA Testing Experience list. The featured filter shows my Top Games selection.</p></div>
+      <p class="development-note">Most games I’ve tested that aren’t shown here are still in development.</p>
+      <div class="game-controls">
+        <div class="game-filters" role="group" aria-label="Filter games">
+          <button type="button" data-filter="all" aria-pressed="true">All games</button>
+          <button type="button" data-filter="featured" aria-pressed="false">Top games</button>
+        </div>
+        <label class="game-search"><span class="sr-only">Search games</span><input type="search" id="game-search" placeholder="Search games…"></label>
+      </div>
+      <p class="game-count" id="game-count" role="status" aria-live="polite">64 games</p>
+      <div class="game-grid">
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/136197597418155" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-dfce6dd34af3da4c336eef3031229fd9/420/420/Image/Png/noFilter" alt="" fetchpriority="high" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>SPLEEF</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/70730585772055" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-5a07d86902e0a91360e2706de904fe92/420/420/Image/Png/noFilter" alt="" fetchpriority="high" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Find Who Punched</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/109602582860614" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-7e43ab166ea506ed4520ff0da2031923/420/420/Image/Png/noFilter" alt="" fetchpriority="high" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Build a Boat For Brainrots</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/119502002622774" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-6eebd85443a3fc0cba8d8528866f81bd/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>My Brainrot Stand</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/132909794864175" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-e4d1ef5ff43eb0b45a733919c48a9cec/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Belly Knockout</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/134879690978154" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-85d9a6c1756a7ce335ec90f27c26c114/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Build and Steal</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="true" href="https://www.roblox.com/games/131756752872026" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-84c82bc9fc1aba6fd80eeb644920e3d8/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Dive Down</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/127182480345009" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-60230b2a282fab19f0145dbc8b227436/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Slap The Brainrots</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="true" href="https://www.roblox.com/games/101272402522756" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-39e22bc83634011882e4c5b12f0ef0f0/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>BBQ Battles</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/112014835052247" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-2f2bed188500dcfc1fb9ecb9f4ba7e35/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Classic Supermarket Simulator</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/76059555697165" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-3b8775124890a1507d3049aa6890da47/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Slime Era Mining Simulator RPG</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/128175755785512" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-f22675f717c3ee1eb99a4a3e4e24dd24/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Goatman</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/98863974117098" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-d217fff2f9a2f6ab841d015cc7327bdc/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Archer Factory</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/119694943600918" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-d6ae3c25dd9b6109ded7ee1ce79364b7/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>1+Speed Kayak Escape</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/87055720781549" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-1ef4906b15bc1eadccfe91beb44ad426/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>My Neighborhood Market</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="true" href="https://www.roblox.com/games/16426359665" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-bc3932457ed28af169579ee56861298b/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Paranormal</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/100434051729399" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-37b18e8760c668cf7716638362858559/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Tap to Get Brainrots</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/83119413945228" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-971a00b771501134f3aac7e85f214b6b/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Word Bomb</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/118403629519701" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-5ef4d8b7eee5c68a7de22b9827e17c88/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Climb to Space</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/113627622022152" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-2655b514a7bd24e94fba7f7f7e00a44d/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Wish Master</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/70725781531023" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-db1ab0d8c02c4e8aad70cb1ac5341250/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Cross The Road</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/106502313058092" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-25ac43c9f1de7887898eb387592f4655/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>FPS Aura Edit Arena</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="true" href="https://www.roblox.com/games/91350524990442" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-0ada184fdf7c9acec3fdfcfbd54647bd/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Dont Get Caught For Hackers!</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/75528440071743" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-b072b7ccd3ed285770a17580d68e9510/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>SMASH Walls For Brainrots!</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/122902171482835" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-d2df35da59f5500acbe10a0ef57d77da/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>+1 Health Per Click</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/125700405216363" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-44a3ca41d1db85f165e572c48ad25689/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Camo Or Snipe!</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/111405784075400" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-03eea2faf755435332ff703ec8eebf49/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Case Unboxing</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/119055906651998" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-3325ccc01f9ba75d70ed0c5c772d0618/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Fast Food Simulator</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="true" href="https://www.roblox.com/games/108843562394237" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-df62a99828903fbc007143e59d11a2a2/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Monkey Bomb Tag</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/79843420626632" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-62b0ce3e2385d20ab0555466badf3f98/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Skate Obby For Brainrots!</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/132229420488312" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-8b907665788462e55c2b28de86aa4844/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Color The World</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/108180124695820" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-65ac3cb8c653fe87539856a4048431c9/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Highway Drifting: Hajwala</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/131443706099680" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-8f438f0014dacb4a7e58db3e04461efd/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Dragon Ball Training</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/112308832557555" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-a3228717da6a4b5a65f55ff4d42d6593/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Quick Hands</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/13733418612" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-8e99f0d335f6a118f03ba92c7b42350f/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Special Forces Simulator</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/139862517286509" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-ff4d34d3bd6f3a535424f0f4231fecec/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Power Simulator X</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/13753835236" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-e7f9ed3abae941be75d7dbc75837474f/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>GearBound</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/73366812515736" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-e41fefe7ad4c620f295f2429b9c48c21/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Defend your Box Fort from Monsters</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/88599461076137" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-3ffe10952183a57e4647598942b7986b/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Fishing Chef</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="true" href="https://www.roblox.com/games/76558904092080" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-713366e28db1d4d81e1474ffc9e127bc/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>The Forge</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="true" href="https://www.roblox.com/games/96645548064314" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-6c62335cbf21472a3bb6bbaf8c0b6194/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Catch And Tame!</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="true" href="https://www.roblox.com/games/76163423410722" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-f846ed2145b3b0e80cd60725f7fad6b4/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>My Gym!</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/135973019386884" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-af71c5897cb6a5726a770ad028039e2f/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Launch a Penguin!</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/88960932513725" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-f855464387287f48cc9412927179ee40/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Fight a Slime</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="true" href="https://www.roblox.com/games/89469502395769" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-380ef736c4071d62f345749da2ce0bc5/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Kick a Lucky Block</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/109509029034984" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-e971ddc33bde9529e127fce4a99ba016/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>+1 Aura Per Click</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/104856666707760" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-e140472d6c4c13268a3bc4df19178ecd/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Killstreak</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="true" href="https://www.roblox.com/games/116223724643557" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-36793affa969b07c4e77a0603a45c706/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>+1 Magic Evolution</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="true" href="https://www.roblox.com/games/82554996468034" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-75ea2a28b0c66fbf49d251cbb855b3ed/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>+1 Pickaxe Swing Escape</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/17698425045" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-b3ee9a4ee17c12e87ca6a4407bff5102/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>fight in a school</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/97960402739248" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-e57ed6f37e00756acaef940d60368786/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Drive and Fight!</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="true" href="https://www.roblox.com/games/137228775845999" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-296ca3e3b0f09a79349caf8b092c5ce1/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Ghost Driver</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="true" href="https://www.roblox.com/games/7041939546" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-14aba459ebb5f6be09ae1cb47bd72123/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Catalog Avatar Creator</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="true" href="https://www.roblox.com/games/85967844112283" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-336c1eec7339c331b4ff1efa0286b88d/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Last Stop</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/80844740579381" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-c794ab4961e8c36bb4659f7700da54d0/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Hide ur Secret Base</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="true" href="https://www.roblox.com/games/98498619006328" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-83467710709daa0a4f60970de88b067a/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Flip a House</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/8446283285" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-641e2bc47f1bab2142c104e68b00962a/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Heroes of Robloxia 2</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/72390882197205" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-8d0169d7a3c6212e98eb972d9f8116f4/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Pop Bubbles!</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="true" href="https://www.roblox.com/games/124216119978534" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-19b71ce0a3c617c78601aa8178de0764/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Ride A Pet</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/128780451608341" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-62608bf3ada870ae27252313f475612e/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Sunshine Valley</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/91552749822595" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-0335579fa2650cdd50dfd688656c5d51/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Run Your Own Farmstead!</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/121738414911392" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-0b9e7dc856ac9de94a47658cf5d23268/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Anime Chronicles</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/118845038679385" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-cdb27b6fdf6bd4783b4bd004df2b75bb/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>100 Crimson Nights</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+        <a class="game-card" data-featured="false" href="https://www.roblox.com/games/81839945715364" target="_blank" rel="noopener noreferrer">
+          <div class="game-cover">
+            <img src="https://tr.rbxcdn.com/180DAY-3564a85d3e427eb3302b154a0aa6c878/420/420/Image/Png/noFilter" alt="" loading="lazy" width="420" height="420">
+            <span class="cover-fallback"><svg><use href="#i-cube"/></svg><span>Image unavailable</span></span>
+          </div>
+          <div class="game-title"><h3>Martial Arts World</h3><svg><use href="#i-up"/></svg></div>
+        </a>
+      </div>
+      <p class="footnote">Game icons are served by Roblox and require an internet connection. Unavailable icons use a placeholder.</p>
+    </section>
+    <section id="reports" class="section section-band">
+      <div class="wrap">
+        <div class="section-heading"><p class="section-index">04 / REPORTS</p><h2>QA report examples.</h2><p>I categorize each bug by its impact on the player. These illustrative reports are fictional and do not describe the games above.</p></div>
+        <div class="severity-guide" aria-label="Bug severity definitions">
+          <article><h3>Major</h3><p>Blocks core gameplay or progression, with no reasonable workaround.</p></article>
+          <article><h3>Moderate</h3><p>Disrupts a feature or the player experience, but play can continue or a workaround exists.</p></article>
+          <article><h3>Minor</h3><p>A small visual or usability issue that has little effect on gameplay.</p></article>
+        </div>
+        <div class="report-grid">
+          <article class="report-card"><div class="report-label"><svg><use href="#i-file"/></svg><span>EXAMPLE / 01</span></div><h3>Reward not reflected in UI</h3><p>A progression display issue with reproduction steps and expected results.</p><button class="text-button" type="button" data-report="reward">View report <svg><use href="#i-arrow"/></svg></button></article>
+          <article class="report-card"><div class="report-label"><svg><use href="#i-file"/></svg><span>EXAMPLE / 02</span></div><h3>Mobile menu overlap</h3><p>A layout issue documenting the affected screen and player impact.</p><button class="text-button" type="button" data-report="mobile">View report <svg><use href="#i-arrow"/></svg></button></article>
+        </div>
+        <noscript><p>Read the examples as Markdown: <a href="./reports/reward.md">Reward report</a> · <a href="./reports/mobile.md">Mobile report</a>.</p></noscript>
+      </div>
+    </section>
+    <section id="skills" class="section wrap">
+      <div class="section-heading"><p class="section-index">05 / SKILLS &amp; TOOLS</p><h2>Testing toolkit.</h2><p>The platform and documentation practices behind my testing approach.</p></div>
+      <div class="tool-grid">
+        <article><svg><use href="#i-game"/></svg><h3>Roblox</h3><p>Hands-on playtesting and experience exploration.</p></article>
+        <article><svg><use href="#i-file"/></svg><h3>QA documentation</h3><p>Structured reports, reproduction steps, and evidence notes.</p></article>
+        <article><svg><use href="#i-chart"/></svg><h3>Gameplay analysis</h3><p>Progression, balance, and player feedback.</p></article>
+      </div>
+    </section>
+    <section id="about" class="section section-band">
+      <div class="wrap about-grid">
+        <div class="section-heading"><p class="section-index">06 / ABOUT</p><h2>About Chalchin.</h2></div>
+        <div class="about-copy"><p>I’m Chalchin, a Roblox QA tester and QA lead, and a player since 2018. I enjoy testing games, learning how their systems work, and sharing feedback that helps developers improve the experience.</p><p>My Roblox username is <strong>chalchin3</strong>. I’m in the <strong>GMT−5</strong> timezone.</p></div>
+      </div>
+    </section>
+    <section id="contact" class="section wrap contact-section">
+      <div class="section-heading"><p class="section-index">07 / CONTACT</p><h2>Get in touch.</h2><p>For Roblox testing conversations, connect through Discord or Roblox.</p></div>
+      <div class="contact-actions">
+        <button class="button button-light" type="button" id="copy-discord">Copy Discord: chalchin <svg><use href="#i-chat"/></svg></button>
+        <a class="button button-outline" href="https://discord.com/users/783358999893639188" target="_blank" rel="noopener noreferrer">Discord profile <svg><use href="#i-up"/></svg></a>
+        <a class="button button-outline" href="https://www.roblox.com/users/495807415/profile" target="_blank" rel="noopener noreferrer">Roblox profile <svg><use href="#i-up"/></svg></a>
+      </div>
+      <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+  <footer class="footer"><div class="wrap"><span>© Chalchin · Roblox QA Portfolio</span><a href="#home">Back to top ↑</a></div></footer>
+  <dialog id="report-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-inner">
+      <div class="dialog-top"><span class="section-index">ILLUSTRATIVE QA REPORT</span><button type="button" id="close-dialog" aria-label="Close report">×</button></div>
+      <h2 id="dialog-title"></h2><div id="dialog-content"></div>
+      <a id="report-download" class="button button-outline" download>Download Markdown <svg><use href="#i-arrow"/></svg></a>
+    </div>
+  </dialog>
+</body>
+</html>

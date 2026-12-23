@@ -30,6 +30,4 @@ The game selection and profile links come from [Chalchin's existing portfolio](h
 
 The reports are fictional examples and use Major, Moderate, and Minor severity categories based on player impact. Replace them with approved reports when available. Game icons load from Roblox's CDN and require an internet connection. Unavailable icons use placeholders. If an icon expires, refresh its URL using the Roblox thumbnail service for its place ID.
 
-## Design reference
 
-The visual direction takes inspiration from [Aterrador's portfolio](https://aterrator.github.io/Aterrador.github.io/). The layout and mark are original to this project.
